@@ -1,0 +1,1 @@
+A Card is *played* when it is directly placed by a player on the Board or as a [Token](token) of another card.
