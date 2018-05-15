@@ -8,4 +8,8 @@ It is suggested that a common break down would be:
 * 1/4 [Spells](spell).
 * 1/4 [Items](item).
 
+Of course, the player is free to make a Deck that consists entirely of Creatures, or just of Creatures and Items, etc. 
+
+Decl building and collecting cards is an important part of the game.
+
 Decks can be saved as a Collection. Each Deck is made from cards in the Players' [card library](card-library).
