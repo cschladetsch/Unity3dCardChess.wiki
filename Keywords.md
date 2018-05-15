@@ -1,1 +1,1 @@
-Are another name for [abilities](abilities).
+Are another name for [abilities](Card-Abilities).
