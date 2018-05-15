@@ -1,4 +1,4 @@
-At the start of the turn, all mana is replenished and the player gains one max mana.
+At the start of the turn, all mana is replenished and the player gains one max mana. All creatures owned by the player are ready to attack or move.
 
 There are three main options a player can take on his turn:
 
