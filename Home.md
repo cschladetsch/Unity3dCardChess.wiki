@@ -1,3 +1,3 @@
 # Chess2
 
-See the [tules](rules) and main [gameloop](gameloop).
+See the [rules](rules) and main [gameloop](gameloop).
