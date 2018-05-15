@@ -1,5 +1,3 @@
-# GameLoop
-
 At the start of the turn, all mana is replenished and the player gains one max mana.
 
 There are three main options a player can take on his turn:
