@@ -1,5 +1,3 @@
-# Card Types
-
 There are three main card types:
 
 1. [Pieces](pieces).
