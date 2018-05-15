@@ -8,4 +8,4 @@ Once on the board, pieces can be moved much like Chess pieces with some clear ex
 
 Some pieces can be Mounted, making the piece stronger.
 
-Unlike Chess,  there is no notion of 'Check' or 'Checkmate'. When a [King](piece-king)is attacked, it loses health. When it's Health is less than zero, the player controlling that King loses the game.
+Unlike Chess,  there is no notion of 'Check' or 'Checkmate'. When a [King](card-king) is attacked, it loses health. When it's Health is less than zero, the player controlling that King loses the game.
