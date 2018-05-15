@@ -1,5 +1,3 @@
-# Card Types - Pieces
-
 There are a common set of piece types in the game:
 
 * [King](card-king)
