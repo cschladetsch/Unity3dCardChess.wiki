@@ -1,1 +1,1 @@
-See [card abilities](abilities).
+See [card abilities](Card-Abilities).
