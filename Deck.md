@@ -10,6 +10,8 @@ It is suggested that a common break down would be:
 
 Of course, the player is free to make a Deck that consists entirely of Creatures, or just of Creatures and Items, etc. 
 
-Decl building and collecting cards is an important part of the game.
+Deck building and collecting cards is an important part of the game.
 
 Decks can be saved as a named collection to be refined over time. Each Deck is made from cards in the Players' [card library](card-library).
+
+The same cards in the players' library can be used in any number of different Decks.
