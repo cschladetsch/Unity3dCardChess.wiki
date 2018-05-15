@@ -1,5 +1,3 @@
-# Spells
-
 There are many different spell cards in the game. The effects of which typically:
 
 * Buff or debuff a creatures' [attributes](attributes).
