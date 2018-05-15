@@ -8,6 +8,6 @@ Each player takes turns doing the following actions until he passes.
 
 Once on the board, pieces can be moved much like Chess pieces with some clear exceptions like Barricades and Siege Engines.
 
-Some pieces can be Mounted, making the piece stronger.
+Some pieces can be [mounted](mounted), making the combined piece stronger by combining their Attack, Health, and [Abilities](abilities).
 
 Unlike Chess, there is no notion of 'Check' or 'Checkmate'. When a [King](card-king) is attacked, it loses health. When it's Health is less than zero, the player controlling that King loses the game.
