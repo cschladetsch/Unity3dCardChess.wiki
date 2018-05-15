@@ -1,5 +1,7 @@
 There can be 30-60 cards in a deck.
 
+Each deck has a unique name.
+
 It is suggested that a common break down would be:
 
 * 1/2 [Creatures](creature).
