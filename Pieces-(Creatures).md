@@ -1,1 +1,1 @@
-There are a number of [Piece Archetypes](piece-types). Each archetype has many sub-types that generally move and attack in the same way, but may have different stats.
+There are a number of [Piece Archetypes](piece-types). Each archetype has many sub-types that generally move and attack in the same way, but may have different [stats](stats).
