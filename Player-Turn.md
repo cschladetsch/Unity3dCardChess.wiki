@@ -1,3 +1,5 @@
+At the start of each turn, you can one max [Mana](mana), up to a limit.
+
 During your turn, you can do the following:
 
 * Play any number of [cards](card), according to your [mana](mana) limit.
