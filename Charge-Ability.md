@@ -1,1 +1,0 @@
-Creates with Charge can move or attack the same turn they are [played](played).
