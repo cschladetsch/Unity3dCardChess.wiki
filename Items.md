@@ -1,0 +1,1 @@
+Items can be placed on [pieces](piece) to change their [stats](stats), and or [abilities](ability).
