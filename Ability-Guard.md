@@ -1,1 +1,0 @@
-Stops other surrounding cards from being attacked.
