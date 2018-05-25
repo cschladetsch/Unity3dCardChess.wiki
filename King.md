@@ -1,6 +1,6 @@
 A King is first placed anywhere on the board by his owner at the start of the game.
 
-A King has 1 Attack and 20 Health.
+A King starts with 1 [Attack](attack) and 20 [Health](health).
 
 A King can move one square in any direction unless he is [mounted](mounted). Once mounted, a King cannot dismount or change what created it is mounted on.
 
