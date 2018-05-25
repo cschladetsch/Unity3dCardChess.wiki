@@ -1,0 +1,1 @@
+A *Paladin* is automatically promoted from a [peon](piece-peon) when you build a [Church](church).
