@@ -1,9 +1,8 @@
-There are the main architypes:
+These are the main architypes:
 
-* Queen
-* Archer
-* Gryphon
-* Barricade
-* Engine
-* Paladin
-
+* [Peon](peon)
+* [Archer](archer)
+* [Knight](knigt)
+* [Construct](construct)
+* [Queen](queen)
+* [King](king)
