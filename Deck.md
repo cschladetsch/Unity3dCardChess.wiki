@@ -1,6 +1,6 @@
-There can be 30-60 cards in a deck.
+There can be 30-50 cards in a deck.
 
-Each deck has a unique name. Players choose which Deck they use before they start a game. The opponent player knows knothing about the other player's deck contents or name.
+Each deck has a unique name. Players choose which Deck they use before they start a game. The opponent player knows nothing about the other player's deck contents or name at the start of the game.
 
 It is suggested that a common break down would be:
 
