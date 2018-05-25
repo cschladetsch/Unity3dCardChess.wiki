@@ -1,0 +1,1 @@
+Players can only play [cards](card) from their *hand* during their [turn](turn).
