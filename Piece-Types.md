@@ -1,7 +1,8 @@
 The main piece types are:
 
-* **Paladin**. Similar to a pawn in chess.
-* **King**. 
+* **[Peon](piece-peon)**. Similar to a pawn in Chess.
+* **[Paladin](piece-paladin)**. 
+* **[King](piece-king)**. Starts with 20 health. When your King dies, you lose the game.
 * **Queen**.
 * **Archer**. Like a Bishop.
 * **Gryphon**. Like a Knight, but can be mounted.
