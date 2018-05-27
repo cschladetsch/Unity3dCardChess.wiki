@@ -1,0 +1,1 @@
+Creature death is permanent.
