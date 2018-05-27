@@ -1,1 +1,1 @@
-Creature movement generally follow the rules of Chess.
+See [movement](piece-movement).
