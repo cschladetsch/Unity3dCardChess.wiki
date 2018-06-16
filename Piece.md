@@ -1,4 +1,4 @@
-A piece is generated produced by playing a [card](card) on your [turn](turn).
+A piece is generally produced by playing a [card](card) on your [turn](turn).
 
 The term 'piece' and 'creature' are interchangeable in this game.
 
