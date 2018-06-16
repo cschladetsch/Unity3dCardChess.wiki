@@ -2,6 +2,8 @@ These are the main game rules.
 
 Each player starts with a [Deck](deck) of cards. There can be 30-50 cards in a Deck.
 
+The game is played on an NxM [Board](board) of alternate colors, like a Chess board but not limited to just 8x8.
+
 At first, each player draws 6 cards from his [deck](deck) to form his initial [hand](hand). He can select any number of cards to discard, which are replaced and the discarded cards are shuffled back into the deck.
 
 Then, starting with the White player, each player takes turns in order. A [turn](turn) consists of playing cards or moving a [piece](piece). 
