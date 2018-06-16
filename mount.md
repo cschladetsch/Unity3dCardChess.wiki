@@ -1,1 +1,1 @@
-See [mounting](mouting).
+See [mounting](Mounting).
