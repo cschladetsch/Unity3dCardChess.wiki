@@ -1,7 +1,10 @@
-At the start of each turn, you can gain one max [Mana](mana), up to a limit of 12.
+At the start of each turn, you can gain one max [Mana](mana), up to a limit of [MaxManaLimit](max mana).
 
-During your turn, you can do the following:
+During your turn, you can do any of the following as many times as you may in any order:
 
 * Play any number of [cards](card), according to your [mana](mana) limit.
-* [Move](move) a [piece](piece). You cannot move a piece if you have played a card, and you cannot play a card if you move a piece during your turn. Put simply, you can play many cards during your [turn](turn) or move a [piece](piece).
+* [Move](move) a [piece](piece). You can only move each piece once per turn.
+* Attack a [creature](creature).
+* [Mount] a creature.
 * Pass. This ends your turn.
+* Resign. End of the game. You lose.
