@@ -5,6 +5,6 @@ During your turn, you can do any of the following as many times as you may in an
 * Play any number of [cards](card), according to your [mana](mana) limit.
 * [Move](move) a [piece](piece). You can only move each piece once per turn.
 * Attack a [creature](creature).
-* [Mount] a creature.
+* [Mount](mount) a creature.
 * Pass. This ends your turn.
 * Resign. End of the game. You lose.
