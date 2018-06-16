@@ -1,3 +1,11 @@
+# Disclaimer
+
+It goes without saying that there will be code changes that affect the rules as described here, making these rules wrong.
+
+The general rule is that what happens in the game is considered canonical, and the text in this wiki is just trying to catch up.
+
+## Overview
+
 See the [rules](rules) and main [gameloop](gameloop).
 
 See a list of the various [pieces](pieces), [spells](spells) and [items](items) in the game.
