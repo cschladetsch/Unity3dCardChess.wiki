@@ -1,6 +1,6 @@
-At the start of the turn, all mana is replenished and the player gains one max mana. 
+At the start of the turn, the player gains one max mana and all available mana is replenished to that max.
 
-All creatures owned by the player are ready to attack or move. 
+All [Creatures](creatures) owned by the [Player](player) are ready to attack or move at the start of the turn.
 
 The player draws one card from his Deck. If his Deck is empty, his King takes 1 damage. The amount of damage thus taken doubles until the player can draw a card at the start of his turn.
 
