@@ -4,9 +4,9 @@ Each player starts with a [Deck](deck) of cards. There can be 30-50 cards in a D
 
 The game is played on an NxM [Board](board) of alternate colors, like a Chess board but not limited to just 8x8.
 
-At first, each player draws 6 cards from his [deck](deck) to form his initial [hand](hand). He can select any number of cards to discard, which are replaced and the discarded cards are shuffled back into the deck.
+At first, each player draws 3 cards from his [deck](deck) to form his initial [hand](hand). He can select any number of cards to discard, which are replaced and the discarded cards are shuffled back into the deck.
 
-Then, starting with the White player, each player takes turns in order. A [turn](turn) consists of playing cards or moving a [piece](piece). 
+Then, starting with the White player, each player takes [turns](turn) in order. A [turn](turn) consists of playing cards or moving a [piece](piece). 
 
 Generally, only one piece can be moved each turn, though many pieces (also known as creatures) can be created on a single turn as mana provides. Creatures cannot attack or move on the turn they placed.
 
