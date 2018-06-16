@@ -1,4 +1,4 @@
-At the start of each turn, you can gain one max [Mana](mana), up to a limit of [MaxManaLimit](max mana).
+At the start of each turn, you can gain one max [Mana](mana), up to a limit of [MaxManaLimit](max-mana).
 
 During your turn, you can do any of the following as many times as you may in any order:
 
