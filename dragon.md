@@ -1,4 +1,6 @@
-Dragons can move in a diamond shape, and attack any adjacent square.
+# Dragon (Creature)
+
+**Dragons** can move in a diamond shape, and attack any adjacent square.
 
 Dragons can be [Mounted](Mounted).
 
@@ -12,7 +14,7 @@ The movement for a Dragon is:
      .
 ```
 
-The attack for a dragon is any adjacent square:
+The attack squares for a dragon is any adjacent square:
 
 ```
    . . .
