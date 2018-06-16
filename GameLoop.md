@@ -1,8 +1,8 @@
-At the start of the turn, the player gains one max mana and all available mana is replenished to that max.
+At the start of the [turn](turn), the [player](player) gains one max [mana](mana) and all available mana is replenished to that maximum value. 
 
-All [Creatures](creatures) owned by the [Player](player) are ready to attack or move at the start of the turn.
+The player draws one [card](card) from his [dec](deck). If his Deck is empty, his King takes 1 damage. The amount of damage thus taken doubles until the player can draw a card at the start of his turn, or he loses the game.
 
-The player draws one card from his Deck. If his Deck is empty, his King takes 1 damage. The amount of damage thus taken doubles until the player can draw a card at the start of his turn.
+All [creatures](creature) owned by the [player](player) are ready to [attack](attack) or [move](move) at the start of each turn.
 
 There are three main options a player can take on his turn:
 
