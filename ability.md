@@ -1,3 +1,3 @@
 # Abilities
 
-See [Ability](ability).
+See [abilities](abilities).
