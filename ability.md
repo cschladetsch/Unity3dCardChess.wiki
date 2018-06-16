@@ -1,3 +1,3 @@
 # Abilities
 
-See [Keywords](keywords).
+See [Ability](ability).
