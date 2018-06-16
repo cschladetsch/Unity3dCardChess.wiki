@@ -1,3 +1,5 @@
+# Abilities
+
 There are main abilities (also known as [Keywords](keywords)) that can be available to creatures:
 
 * **[Guard](guard)**. All cards within some [orthongal distance](orthogonal-distance) of this card cannot be attacked while the Guard is active. The Guard must be attacked instead.
