@@ -1,8 +1,8 @@
 # Bewilderment
 
-When a [creature](creature) is first summoned by a [player](player), it is **bewildered **until the start of the players turn.
+When a [creature](creature) is first summoned by a [player](player), it is **bewildered** until the start of the players next [turn](turn).
 
-A Bewildered creature:
+A **Bewildered** creature:
 
 * Cannot [Move](move).
 * Cannot [Attack](attack).
