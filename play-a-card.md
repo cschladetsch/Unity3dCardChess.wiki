@@ -6,7 +6,7 @@ There are three types of cards to play:
 
 A player can only move one [piece](piece) each [turn](turn).
 
-When a creature is placed on the [board](board) from the players' [hand](hand), it can do nothing except defend until the start of the players next turn.
+When a creature is placed on the [board](board) from the players' [hand](hand), it is [bwildered](bewildered) and can do nothing except defend itself until the start of the players next turn.
 
 Specifically: you may not play a creature then:
 
