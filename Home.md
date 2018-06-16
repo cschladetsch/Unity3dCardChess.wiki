@@ -12,4 +12,4 @@ See a list of the various [pieces](pieces), [spells](spells) and [items](items) 
 
 There are simple rules about [Moving](moving) pieces.
 
-The number of cards available will increase over time.
+The number of [cards](card) available will increase over time.
