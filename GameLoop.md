@@ -4,7 +4,7 @@ The player draws one [card](card) from his [deck](deck). If his Deck is empty, h
 
 All [creatures](creature) owned by the [player](player) are ready to [attack](attack) or [move](move) at the start of each turn.
 
-There are three main options a player can take on his turn:
+These are the main options a player can take on his turn:
 
 * [Play a Card from his Deck](play-a-card)
 * [Move a Piece on the Board](move-a-piece)
