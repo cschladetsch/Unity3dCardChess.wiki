@@ -1,0 +1,1 @@
+What decides the outcome of a given interaction is _always_ defined by the source code.
