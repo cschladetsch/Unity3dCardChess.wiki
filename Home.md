@@ -1,6 +1,6 @@
 # Disclaimer
 
-It goes without saying that there will be code changes that affect the rules as described here, making these rules wrong.
+It goes without saying that there will be code changes that affect the rules as described here, making these rules wrong. In all cases, the (Free, Open Source) code is the definitive [Oracle](Oracle).
 
 The general rule is that what happens in the game is considered canonical, and the text in this wiki is just trying to catch up.
 
