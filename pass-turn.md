@@ -1,1 +1,1 @@
-Whenever a [player](player) decides to pass his turn, nothing happens and [priority](priority) is given to the next player in order.
+Whenever a [player](player) decides to _pass_ his turn, nothing happens and [priority](priority) is given to the next player in order.
