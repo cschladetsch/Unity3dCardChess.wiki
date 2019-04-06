@@ -1,4 +1,8 @@
-At the start of his [turn](turn), the [player](player) gains one max [mana](mana) and all available mana is replenished to that maximum value. 
+At the start of his [turn](turn), the [player](player) gains one max [mana](mana) and all available mana is replenished to that maximum value.
+
+Adding [cards](card) that make [mana](mana) was considered. This would be more like Magic:The Gathering rather than Hearthstone or The ElderScrolls: Legends.
+
+However, the simple idea that each turn allows for a larger play removes the mana screw/flood of MtG while also reducing the time to play a game. The ideal time for me (the designer) is ~5-10 minutes per game.
 
 The player draws one [card](card) from his [deck](deck). If his Deck is empty, his King takes 1 damage. The amount of damage thus taken doubles until the player can draw a card at the start of his turn, or he loses the game.
 
