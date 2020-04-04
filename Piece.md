@@ -1,4 +1,4 @@
-A piece is generally produced by playing a [card](card) on your [turn](turn). See also [card archetypes](Archetypes).
+A piece is generally produced by playing a [card](card) on your [turn](turn). See also [card archetypes](Card-Archetype).
 
 The term 'piece' and 'creature' are interchangeable in this game.
 
