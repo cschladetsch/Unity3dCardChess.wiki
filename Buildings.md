@@ -4,4 +4,4 @@ _Buildings_ have an inherent [Strength](Strength). Some buildings can be [Occupi
 
 _Buildings_ cannot be moved once they are placed on the [Board](Board).
 
-Other buildings can be used to research new abilities for existing [archetypes](Card-Archetypes).
+Other buildings can be used to research new abilities for existing [archetypes](Creature-Archetype).
