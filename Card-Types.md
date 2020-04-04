@@ -1,6 +1,6 @@
 There are three main card types:
 
-1. [Pieces](pieces).
+1. [Pieces](piece).
 1. [Items](items).
 1. [Spells](spells).
 
