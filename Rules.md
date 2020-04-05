@@ -18,3 +18,11 @@ Generally, only one piece can be moved each turn, though many pieces (also known
 Some pieces can be [mounted](mounted), making the combined piece stronger by combining their [Attack](attack), [Health](health), and [Abilities](abilities).
 
 Unlike Chess, there is no notion of 'Check' or 'Checkmate'. When a [King](king) is attacked, it loses health. When the King's Health is less than or equal to zero, the player controlling that King loses the game.
+
+On the other hand, the rules could be as above *plus*:
+
+* A King cannot move into Check. 
+* A King cannot be placed on the Board in Check.
+* If a King ends the turn in Check he loses the game.
+
+This might be a matter of simple gameplay trial and error.
