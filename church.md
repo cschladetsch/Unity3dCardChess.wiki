@@ -1,3 +1,5 @@
 A [building](Building) that promotes [peons](Peon) to [paladins](Paladin).
 
 Churches can [barrack](Barrack) up to 3 other [pieces](Piece) and has the natural [health](Health) of 5.
+
+Churches also allow the placement of [priest](Priest) pieces.
