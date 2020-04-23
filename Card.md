@@ -2,7 +2,7 @@ Cards start in your [deck](deck) and are brought into your [hand](hand).
 
 If you have sufficient [mana](mana), you can play a card during your [turn](turn) by paying it's mana cost then placing it on a valid location on the [board](Board).
 
-You can play as many cards during your turn as long as you have sufficient mana. Or, you can only place one card per turn. See<sup>1</sup>.
+You can play as many cards during your turn as long as you have sufficient mana. Or, you can only place one card per turn<sup>1</sup>.
 
 Many cards have restrictions on where they can be placed with respect to other cards, especially the [King](king).
 
