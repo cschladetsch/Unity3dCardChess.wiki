@@ -1,0 +1,1 @@
+A King is in _Check_ if it can be attacked by an enemy piece.
