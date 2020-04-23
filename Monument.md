@@ -1,6 +1,6 @@
 A *monument* is a [building](Building) with [stats](Status) `5/0/0`.
 
-Each [player](Player) can have at most one *monument* on the [board](Board) at any time.
+Each [player](Player) can have at most one *monument* on the [board](Board) at any time. Players can attack their own monuments.
 
 Before creating a monument, a player must have a [Church](Church) or a [Crypt](Crypt).
 
