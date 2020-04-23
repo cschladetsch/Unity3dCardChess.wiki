@@ -1,1 +1,1 @@
-Chess2 - Rules (Preliminary)
+CardChess - Rules 2020 (Preliminary)
