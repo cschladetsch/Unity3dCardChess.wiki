@@ -1,0 +1,1 @@
+A construct is another term for a [building](Buildings).
