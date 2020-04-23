@@ -1,6 +1,4 @@
-# Abilities
-
-There are main abilities that can be available to creatures:
+These are the main abilities that can be available to creatures:
 
 * **[Guard](guard)**. All cards within some [orthongal distance](orthogonal-distance) of this card cannot be attacked while the Guard is active. The Guard must be attacked instead.
 * **[Charge](charge)**. Cards with charge are not [bewildered](Bewildered) when they are first played.
