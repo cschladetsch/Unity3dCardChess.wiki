@@ -1,1 +1,0 @@
-A Church is a [building](Building) that promotes all [Peons](Peon) to [Knights](Knight).
