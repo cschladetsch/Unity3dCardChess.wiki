@@ -1,4 +1,4 @@
-A monument is a [building](Building) with typical status 5/0/0.
+A monument is a [building](Building) with typical [stats](Status) `5/0/0`.
 
 Each [player](Player) can have at most one *monument* on the [board](Board) at any time.
 
