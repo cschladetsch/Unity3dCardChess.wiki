@@ -1,3 +1,5 @@
-A *Monolith* negates effects of all [Churches](Churches) and [Libraries](Library).
+A *Monolith* negates the effects of all other [Churches](Churches) and [Libraries](Library).
 
-When on the [board](Board) [pieces](Piece) that have no adjacent friendly piece have a +1 Health [stat](Stats).
+When [onboard](Board) [pieces](Piece) owned by a player have a Monolith, they:
+* gain +1 Health [stat](Stats) if no adjacent friendly piece.
+* gain +1 Attack [stat](Stats) if no adjacent friendly piece.
