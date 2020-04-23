@@ -6,6 +6,6 @@ You can play as many cards during your turn as long as you have sufficient mana.
 
 Many cards have restrictions on where they can be placed with respect to other cards, especially the [King](king).
 
-You can only [move](move) any number of [piece]s(piece) each [turn](turn). Each time you move a piece, it costs 1 mana.
+You can [move](move) any number of [piece]s(piece) each [turn](turn). Each time you move a piece, it costs 1 mana. You cannot move the same piece more than once each turn.
 
 <sup>1</sup>These rules are fluid and designed around solid gameplay, not arbitrary mechanics.
