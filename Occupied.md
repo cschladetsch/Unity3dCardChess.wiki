@@ -1,0 +1,1 @@
+Pieces can be placed in Buildings. Such pieces can attack from the building as if they were placed at that location, however any damage that piece would take is instead taken from the Health of the Building.
