@@ -1,0 +1,1 @@
+A King is in CheckMate if it is in [Check](Check) and cannot move out of check by the end of the owner's [turn](Turn).
