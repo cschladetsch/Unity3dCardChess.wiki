@@ -2,27 +2,28 @@ These are the main game rules.
 
 Each player starts with a [Deck](deck) of cards. There can be 30-50 cards in a Deck.
 
-The game is played on an NxM [Board](board) of alternate colors, like a Chess board but not limited to just 8x8.
+The game is played on an NxM [Board](board) of alternate colors, like a Chessboard but not limited to just 8x8.
 
-At first, each player draws 3 cards from his [deck](deck) to form his initial [hand](hand). He can select any number of cards to discard, which are replaced and the discarded cards are shuffled back into the deck.
+At first, each player draws 3 cards from his [deck](deck), plus a [King](King) to form his initial [hand](hand). He can select any number of cards to discard, which are replaced and the discarded cards are shuffled back into the deck.
 
-Then, starting with the White player, each player takes [turns](turn) in order. A [turn](turn) consists of playing cards or moving a [piece](piece). 
+Then, starting with the White player, each player takes [turns](turn) in order. A [turn](turn) consists of playing cards or moving [piece]'s(piece). 
 
-Generally, only one piece can be moved each turn, though many pieces (also known as creatures) can be created on a single turn as mana provides. Creatures cannot attack or move on the turn they placed.
+A piece can only be moved once each turn.
 
-* [Pieces](piece) can be played on the Board by using mana to case Piece Cards.
+Pieces cannot attack or move on the turn they placed on the [board](Board).
+
+* [Pieces](piece) can be played on the Board by using mana to cast Piece Cards.
 * [Spells](spell) and [items](item) can also be played by spending the mana for each card.
-* The player can pass the turn.
+* The player can pass the turn at any time that his [King](King) is not in [check](Check).
 * A piece on the board can be [moved](move). In general, this can happen only once per turn.
 
-Some pieces can be [mounted](mounted), making the combined piece stronger by combining their [Attack](attack), [Health](health), and [Abilities](abilities).
+## Lose Conditions
+* If at the end of a player's turn, his King is still in Check, then he loses the game.
+* If at the start of a player's turn, he has no more cards to draw from his [deck](Deck), then he loses the game.
+* When a [King](king) is attacked, it loses health. When the King's Health is less than or equal to zero, the player controlling that King loses the game.
 
-Unlike Chess, there is no notion of 'Check' or 'Checkmate'. When a [King](king) is attacked, it loses health. When the King's Health is less than or equal to zero, the player controlling that King loses the game.
-
-On the other hand, the rules could be as above *plus*:
-
-* A King cannot move into Check. 
+## Move limitations
+* A King cannot move into Check - either by being placed or by destroying another piece.
+  * Note that a King can _attack_ another piece. However, if that attack results in the defending piece being destroyed then the King cannot move into Check by moving to the square of the defending piece. 
 * A King cannot be placed on the Board in Check.
 * If a King ends the turn in Check he loses the game.
-
-This might be a matter of simple gameplay trial and error.
