@@ -1,4 +1,4 @@
-A [building](Building) that promotes [peons](Peon) to [paladins](Paladin).
+A [building](Building) that promotes [peons](Peon) to [paladins](Paladin) and [knights](Knight) to [gryphons](Gryphon).
 
 Churches can [barrack](Barrack) up to 3 other [pieces](Piece) and has the natural [health](Health) of 5.
 
