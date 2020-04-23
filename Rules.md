@@ -15,7 +15,7 @@ Pieces cannot attack or move on the turn they placed on the [board](Board).
 * [Pieces](piece) can be played on the Board by using mana to cast Piece Cards.
 * [Spells](spell) and [items](item) can also be played by spending the mana for each card.
 * The player can pass the turn at any time that his [King](King) is not in [check](Check).
-* A piece on the board can be [moved](move). In general, this can happen only once per turn.
+* A piece on the board can be [moved](move).
 
 ## Lose Conditions
 * If at the end of a player's turn, his King is still in Check, then he loses the game.
