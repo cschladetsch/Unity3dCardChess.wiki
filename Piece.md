@@ -1,5 +1,5 @@
 A piece is generally produced by playing a [card](card) on your [turn](turn). See also [card archetypes](Card-Archetype).
 
-The term 'piece' and 'creature' are interchangeable in this game.
+The terms 'piece' and 'creature' are interchangeable in this game.
 
-Some pieces can be [mounted](mounted). Some, like Paladins, can be [promoted](promoted) when they reach the other end of the [board](board).
+Some pieces can be [mounted](mounted). Some, like Paladins, can be [promoted](Promoted) when they reach some certain criteria, like killing N other creatures, making M moves, etc.
