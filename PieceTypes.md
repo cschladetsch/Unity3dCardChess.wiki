@@ -2,7 +2,7 @@ The main piece types are:
 
 * **[Peon](peon)**. Similar to a pawn in Chess.
 * **[Paladin](paladin)**. [Churches](churches) allow Peons to be promoted to Paladins.
-* **[King](king)**. It starts with 20 health. When your King dies, you lose the game.
+* **[King](king)**. When your King dies or is [CheckMated](CheckMate), you lose the game.
 * **[Queen](queen)**. Must be spawned adjacent to your King.
 * **[Archer](archer)**. Like a Bishop, but can promote to [Ballista](Ballista) with [Statue](Statue).
 * **[Knight](knight)**. Like a Knight in chess, but can promote to Gryphon with a [Church](Church).
