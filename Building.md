@@ -1,1 +1,1 @@
-See (buildings)[Buildings].
+See [buildings](Buildings).
