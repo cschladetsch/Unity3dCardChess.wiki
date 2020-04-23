@@ -9,4 +9,4 @@ When a Crypt is onboard for a given player:
 [Promotion](Promotion):
 
 * [Peons](Peon) can be turned to [zombies](Zombie)
-* [Knights](Knight) can be turned to [Lyches](Lych)
+* [Knights](Knight) can be turned to [Liches](Lich)
