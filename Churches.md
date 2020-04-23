@@ -1,1 +1,1 @@
-See [Church].
+See [Church](Church).
